@@ -75,3 +75,18 @@ sets the OBJ layer
 sets the starting graphics tile
 ## Return
 none
+
+# hrt_AffineOBJ
+## Usage
+Used to scale and rotate a sprite
+## Arguments
+### rotDataIndex
+the sprite ID
+### angle
+the angle of rotation
+### x_scale
+the horizontal stretch
+### y_scale
+the vertical stretch
+## Return
+None
