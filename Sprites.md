@@ -1,5 +1,5 @@
 # hrt_CopyOAM
-##Arguments
+## Arguments
 None
-##Usage
+## Usage
 Designed for Copying the sprite data in IWRAM to the OAM.
